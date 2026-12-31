@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Love Story 💗</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Georgia, serif;
+  background: #fff7fa;
+  color: #743d55;
+  overflow-x: hidden;
+}
+
+:root {
+  --pink: #ef8eae;
+  --darkpink: #c94f7b;
+  --light: #fff7fa;
+  --gold: #d8ad70;
+}
+
+section {
+  min-height: 100vh;
+  padding: 65px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+}
+
+h1 {
+  color: var(--darkpink);
+  font-size: clamp(38px, 10vw, 65px);
+  margin: 20px 0;
+}
+
+h2 {
+  color: var(--darkpink);
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+.small {
+  letter-spacing: 3px;
+  font-size: 11px;
+  color: #c47b99;
+}
+
+button {
+  background: linear-gradient(135deg,#f5a9c2,#e878a0);
+  color: white;
+  padding: 15px 27px;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 28px;
+  box-shadow: 0 5px 20px #e9a3bb80;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+/* Welcome */
+
+#welcome {
+  background:
+    radial-gradient(circle at center,#ffffff,#ffe5ee,#f8c6d8);
+}
+
+.couple {
+  font-size: 65px;
+  margin: 25px;
+  animation: walk 2s infinite alternate;
+}
+
+@keyframes walk {
+  from { transform: translateX(-12px); }
+  to { transform: translateX(12px); }
+}
+
+.decor {
+  font-size: 24px;
+  color: #e68baa;
+  margin: 15px;
+}
+
+/* Floating hearts */
+
+.floating {
+  position: fixed;
+  bottom: -30px;
+  pointer-events: none;
+  z-index: 10;
+  animation: floatUp 6s linear forwards;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(0); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+/* Memories */
+
+#memories {
+  background: linear-gradient(180deg,#fff7fa,#ffe5ed,#fff);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 15px;
+  width: 100%;
+  max-width: 650px;
+  margin-top: 25px;
+}
+
+.photo {
+  background: white;
+  padding: 9px;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px #d88da633;
+  border: 1px solid #f5d0dc;
+}
+
+.photo img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.photo p {
+  font-size: 13px;
+  padding: 10px 2px;
+  color: #c45d84;
+}
+
+/* Letter */
+
+#letter {
+  background: linear-gradient(135deg,#ffe9f0,#fff,#fbd5e2);
+}
+
+.envelope {
+  background: #fff;
+  padding: 28px 20px;
+  width: 100%;
+  max-width: 430px;
+  border: 1px solid #f3c1d1;
+  border-radius: 15px;
+  box-shadow: 0 10px 35px #d88da633;
+}
+
+.envelope h3 {
+  color: #c94f7b;
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+#letterContent {
+  display: none;
+  text-align: left;
+  white-space: pre-line;
+  line-height: 1.9;
+  color: #754b5c;
+  margin-top: 20px;
+}
+
+.signature {
+  text-align: right;
+  color: #c94f7b;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Final surprise */
+
+#final {
+  background: radial-gradient(circle,#fff,#ffe0eb,#f8b9cf);
+}
+
+.heart {
+  font-size: 110px;
+  color: #ee719a;
+  filter: drop-shadow(0 0 20px #ee719a);
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.22); }
+}
+
+.finalText {
+  font-size: 20px;
+  color: #c94f7b;
+  margin-top: 20px;
+}
+
+footer {
+  background: #fff7fa;
+  text-align: center;
+  padding: 20px;
+  color: #c47b99;
+  font-size: 12px;
+}
+
+@media(max-width:400px) {
+  .photo img { height: 135px; }
+  section { padding: 45px 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- FIRST PAGE -->
+
+<section id="welcome">
+
+<div class="decor">♡ ✧ ♡ ✧ ♡</div>
+
+<p class="small">A LITTLE NEW YEAR SURPRISE</p>
+
+<div class="couple">🚶‍♀️ 💗 🚶‍♂️</div>
+
+<h1>Our Little Love Story</h1>
+
+<p>
+Two people, countless memories,
+and a beautiful story to celebrate.
+</p>
+
+<button onclick="goTo('memories')">
+Enter Our World 💗
+</button>
+
+<div class="decor">✧ Made with Love ✧</div>
+
+</section>
+
+
+<!-- MEMORIES PAGE -->
+
+<section id="memories">
+
+<p class="small">OUR BEAUTIFUL JOURNEY</p>
+
+<h2>Our Memories 💗</h2>
+
+<p>
+Some moments become memories,
+and some memories become special forever.
+</p>
+
+<div class="gallery">
+
+<div class="photo">
+<img src="photo1.jpg" alt="Memory 1">
+<p>Our First Memory 🌸</p>
+</div>
+
+<div class="photo">
+<img src="photo2.jpg" alt="Memory 2">
+<p>Beautiful Moments 💗</p>
+</div>
+
+<div class="photo">
+<img src="photo3.jpg" alt="Memory 3">
+<p>Our Little Happiness ✨</p>
+</div>
+
+<div class="photo">
+<img src="photo4.jpg" alt="Memory 4">
+<p>Special Days 🌷</p>
+</div>
+
+</div>
+
+<button onclick="goTo('letter')">
+Read Something Special 💌
+</button>
+
+</section>
+
+
+<!-- LETTER PAGE -->
+
+<section id="letter">
+
+<p class="small">A MESSAGE FROM MY HEART</p>
+
+<h2>For You 💌</h2>
+
+<div class="envelope">
+
+<h3>To My Favourite Person</h3>
+
+<p>A little letter, just for you... 🌷</p>
+
+<button id="openBtn" onclick="openLetter()">
+Open My Letter 💗
+</button>
+
+<div id="letterContent">
+Dear My Favourite Person,
+
+As we welcome another beautiful year,
+I want you to know that all our little
+moments mean so much to me.
+
+Thank you for being a special part of
+my journey and for all the smiles,
+memories and happiness.
+
+May this new year bring us more
+beautiful moments, laughter and
+wonderful memories together.
+
+I hope our story keeps getting
+more beautiful with every new chapter.
+
+Happy New Year 2027! 💗
+
+With lots of love,
+Your Favourite Person 🌸
+
+<div class="signature">Sending You Lots of Love 💗</div>
+</div>
+
+</div>
+
+<button onclick="goTo('final')">
+One Last Surprise ✨
+</button>
+
+</section>
+
+
+<!-- FINAL PAGE -->
+
+<section id="final">
+
+<p class="small">A LITTLE SURPRISE FOR YOU</p>
+
+<div class="heart">♥</div>
+
+<h1>Happy New Year 2027!</h1>
+
+<p class="finalText">
+New Year, New Memories,
+<br>
+More Smiles, More Happiness. 💗
+</p>
+
+<div class="decor">
+♡ ✧ ♡ ✧ ♡
+</div>
+
+<p>
+Here's to another beautiful chapter
+of our story. 🌸
+</p>
+
+<button onclick="goTo('welcome')">
+Watch Our Story Again ↻
+</button>
+
+</section>
+
+<footer>
+Made with love and lots of pink sparkles 💗
+<br>
+Our Little Love Story • 2027
+</footer>
+
+<script>
+
+// Page navigation
+
+function goTo(id) {
+  document.getElementById(id)
+    .scrollIntoView({behavior:"smooth"});
+}
+
+// Open the letter
+
+function openLetter() {
+  document.getElementById("letterContent").style.display = "block";
+  document.getElementById("openBtn").style.display = "none";
+}
+
+// Floating hearts and sparkles
+
+function createFloating() {
+  const item = document.createElement("span");
+
+  item.className = "floating";
+  item.innerHTML = Math.random() > 0.5 ? "💗" : "✧";
+
+  item.style.left = Math.random() * 100 + "vw";
+  item.style.fontSize = (12 + Math.random() * 15) + "px";
+  item.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+  document.body.appendChild(item);
+
+  setTimeout(() => item.remove(),8000);
+}
+
+setInterval(createFloating,500);
+
+</script>
+
+</body>
+</html>
